@@ -1,0 +1,90 @@
+.work { background-color: #ff8c66; }
+.play { background-color: #56c2e6; }
+.study { background-color: #ff5c7c; }
+.exercise { background-color: #4acf81; }
+.social { background-color: #7536d3; }
+.selfcare { background-color: #f1c65b; }
+
+.activity{
+  border-radius: 15px;
+ width: 300px;
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+.activity h3 {
+  margin: 0;
+}
+.activity h4 {
+  float: right;
+}
+
+.activity p {
+  font-size: 2rem;
+  margin: 0.5rem 0;
+}
+
+.activity span {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+.card-content {
+  background-color: #1c1f4a;
+  border-radius: 15px;
+  padding: 1.5rem;
+  position: relative;
+  top: 50px; /* pulls content down from the colored header area */
+  z-index: 2;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  height: 200px;
+}
+
+.card-content:hover {
+  background-color: #242a5a;
+  transform: translateY(-4px);
+}
+
+.card-contentInner 
+
+{display: flex;
+    justify-content: space-between;
+}
+.card-contentInner  h3 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin: 0;
+ 
+ 
+}
+.activity-icon {
+  position: absolute;
+  top: 0;
+  right: 1rem;
+  width: 60px;
+  
+  pointer-events: none;
+}
+
+.card-contentInner  h4 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin: 0;
+ 
+ 
+}
+
+.card-content p {
+  font-size: 2.5rem;
+  font-weight: 300;
+  margin: 1rem 0 0.3rem;
+}
+
+.card-content span {
+  font-size: 0.9rem;
+  color: #b0b3d0;
+}
+@media (max-width: 600px) {
+  
+}
